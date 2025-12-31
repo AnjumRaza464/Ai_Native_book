@@ -1,0 +1,162 @@
+---
+id: 3
+title: "Specification-Driven Development"
+summary: "Master the art of writing effective prompts and specifications for AI"
+order: 3
+---
+
+# Specification-Driven Development
+
+The quality of AI output is directly proportional to the quality of your input. In AI-native development, specifications become your primary tool for directing AI assistance. This chapter teaches you to write specifications that consistently yield excellent results.
+
+## Writing Effective AI Prompts and Specifications
+
+Great specifications share common characteristics. They are clear, complete, constrained, and contextual. Let's explore each dimension.
+
+**Clarity: Say What You Mean**
+
+Ambiguity is the enemy of effective AI collaboration. Consider these contrasting examples:
+
+```
+❌ Vague: "Make a login form"
+✅ Clear: "Create a login form component with email and password fields,
+          client-side validation, and a submit button that calls the
+          auth API endpoint"
+```
+
+**Completeness: Include What Matters**
+
+A complete specification covers:
+
+1. **The Goal**: What should the end result accomplish?
+2. **The Constraints**: What limitations must be respected?
+3. **The Context**: What existing code/patterns should be followed?
+4. **The Acceptance Criteria**: How do we know it's done?
+
+**Example Complete Specification:**
+
+```markdown
+## Feature: User Authentication Form
+
+### Goal
+Create a login form that authenticates users against our API.
+
+### Requirements
+- Email field with format validation
+- Password field with minimum 8 characters
+- "Remember me" checkbox
+- Submit button with loading state
+- Error message display for failed attempts
+
+### Constraints
+- Use shadcn/ui form components
+- Follow existing form patterns in src/components/forms/
+- All text must support i18n
+
+### Acceptance Criteria
+- Form validates before submission
+- Loading state shown during API call
+- Success redirects to dashboard
+- Failure shows appropriate error message
+```
+
+**Constraint Setting: Bound the Solution Space**
+
+Constraints help AI focus on appropriate solutions:
+
+- **Technical constraints**: "Use React Query for data fetching"
+- **Style constraints**: "Follow our existing component patterns"
+- **Performance constraints**: "Must render in under 100ms"
+- **Scope constraints**: "Only handle the happy path; error handling comes later"
+
+**Context Provision: Set the Stage**
+
+AI performs better with context about:
+
+- The broader project architecture
+- Related existing code
+- Team conventions and preferences
+- Dependencies and their versions
+
+**Prompt Templates**
+
+Develop templates for common specification types:
+
+```
+[Feature Specification Template]
+## Overview: [one sentence summary]
+## User Story: As a [user], I want [capability] so that [benefit]
+## Requirements: [numbered list]
+## Technical Constraints: [technologies, patterns, limitations]
+## Examples: [concrete examples of expected behavior]
+## Out of Scope: [what this doesn't include]
+```
+
+## Iterative Refinement with AI Feedback
+
+Rarely will your first attempt produce perfect results. Iterative refinement is a core skill in AI-native development.
+
+**The Refinement Cycle**
+
+1. **Generate**: Provide your initial specification
+2. **Evaluate**: Review the AI's output critically
+3. **Identify Gaps**: What's missing or incorrect?
+4. **Refine Specification**: Add clarity where needed
+5. **Regenerate**: Get improved output
+6. **Repeat**: Until quality meets standards
+
+**Effective Feedback Patterns**
+
+When refining, be specific about what needs improvement:
+
+```
+❌ Vague feedback: "This isn't quite right"
+✅ Specific feedback: "The validation runs on blur, but it should
+                       run on submit. Also, the error message position
+                       should be below the field, not beside it."
+```
+
+**Incremental Building**
+
+Complex features benefit from incremental development:
+
+1. Start with the core functionality
+2. Add validation and error handling
+3. Enhance with edge case handling
+4. Polish the user experience
+5. Add accessibility features
+
+This approach lets you validate each layer before building the next.
+
+**Version Your Specifications**
+
+Keep track of specification evolution:
+
+```
+v1: Basic login form
+v2: Added validation requirements
+v3: Added loading states and error handling
+v4: Added accessibility requirements
+```
+
+**Learn from Failures**
+
+When AI output misses the mark:
+
+- Analyze what was misunderstood
+- Identify the ambiguity or missing context
+- Update your specification patterns
+- Build a personal library of effective specifications
+
+**Maintaining a Specification Library**
+
+Over time, build a collection of proven specifications:
+
+- Common component specifications
+- Standard API endpoint specifications
+- Testing specifications for various scenarios
+- Documentation specifications
+
+These become starting points that you customize for specific needs, accelerating future development while maintaining quality.
+
+The art of specification-driven development improves with practice. Each interaction teaches you more about communicating effectively with AI, making you a more effective developer overall.

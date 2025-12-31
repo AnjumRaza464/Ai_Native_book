@@ -1,0 +1,123 @@
+---
+id: 2
+title: "Designing for AI Collaboration"
+summary: "Learn how to structure projects and partnerships for effective AI assistance"
+order: 2
+---
+
+# Designing for AI Collaboration
+
+Effective AI-native development requires intentional design—not just of your software, but of your entire development process. This chapter explores how to structure projects and establish partnership models that maximize the value of AI collaboration.
+
+## Human-AI Partnership Models
+
+The relationship between developers and AI can take many forms. Understanding these models helps you choose the right approach for different situations and optimize your collaboration patterns.
+
+**The Navigator Model**
+
+In this model, the human developer acts as the navigator, setting direction and making strategic decisions, while AI serves as the driver, handling implementation details. This works well for:
+
+- Complex features requiring domain expertise
+- Architectural decisions with long-term implications
+- Situations where context is critical
+
+**The Pair Programming Model**
+
+Here, human and AI work side-by-side as equals. The human might start a function, and AI completes it. Or AI proposes a solution, and the human refines it. This model excels in:
+
+- Exploratory development
+- Learning new technologies
+- Rapid prototyping
+
+**The Reviewer Model**
+
+AI generates initial implementations, and humans focus primarily on review and refinement. This scales well for:
+
+- Boilerplate-heavy tasks
+- Well-defined specifications
+- Large-scale refactoring
+
+**The Consultant Model**
+
+Humans do most of the coding but consult AI for specific questions, alternatives, or explanations. This suits:
+
+- Maintaining existing codebases
+- Debugging complex issues
+- Understanding unfamiliar code
+
+**Choosing the Right Model**
+
+The best developers fluently switch between these models based on the task at hand:
+
+```
+Task Complexity     → Higher = Navigator Model
+Specification Clarity → Higher = Reviewer Model
+Domain Knowledge Gap → Higher = Consultant Model
+Exploration Needs    → Higher = Pair Programming Model
+```
+
+The key is recognizing that no single model fits all situations. Flexibility and situational awareness are hallmarks of effective AI-native developers.
+
+## Structuring Projects for AI Assistance
+
+Project structure significantly impacts how effectively AI can assist you. Well-organized projects enable AI to understand context quickly and generate more accurate responses.
+
+**Clear Directory Structure**
+
+AI works best when it can quickly understand where things belong. Consider this AI-friendly structure:
+
+```
+project/
+├── specs/           # Feature specifications
+├── src/
+│   ├── components/  # Reusable UI components
+│   ├── features/    # Feature-specific code
+│   ├── lib/         # Utility functions
+│   └── types/       # Type definitions
+├── tests/           # Test files mirror src/
+└── docs/            # Documentation
+```
+
+**Documentation as Context**
+
+In AI-native development, documentation serves double duty: it helps human collaborators AND provides context for AI. Prioritize:
+
+1. **README files** at each directory level explaining purpose
+2. **Type definitions** that document data structures
+3. **Code comments** for complex logic
+4. **Architecture decision records** for significant choices
+
+**Consistent Patterns**
+
+AI learns from patterns in your codebase. The more consistent your patterns, the better AI can:
+
+- Generate code matching your style
+- Suggest improvements aligned with your conventions
+- Identify anomalies and potential issues
+
+**Establishing Conventions:**
+
+- Name files and functions consistently
+- Use the same error handling patterns throughout
+- Maintain uniform import ordering
+- Apply consistent formatting (let tools handle this)
+
+**Modular Design**
+
+Small, focused modules are easier for AI to understand and work with:
+
+- Functions should do one thing well
+- Components should have clear boundaries
+- Dependencies should be explicit
+- Side effects should be isolated
+
+**The AI Context Window**
+
+Remember that AI has limited context. Structure your code so that:
+
+- Related code lives close together
+- Files are focused and not too long
+- Dependencies are clear from imports
+- Essential context fits within typical limits
+
+By designing your projects with AI collaboration in mind, you create an environment where AI can contribute most effectively. This investment in structure pays dividends throughout the development lifecycle.
